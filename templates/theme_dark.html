@@ -1,0 +1,107 @@
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <style>
+          html, body, [class*="css"] { font-family: 'Noto Sans Thai', sans-serif !important; }
+          .block-container { padding-top: 1.4rem !important; max-width: 1320px !important; }
+          .apex-title { font-family: 'Chakra Petch', 'Noto Sans Thai', sans-serif !important; }
+          .pill {
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+            border: 1px solid;
+          }
+          
+          :root {
+            --text-primary: #ffffff;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --accent-cyan: #67e8f9;
+            --accent-win: #6ee7b7;
+            --accent-loss: #fda4af;
+            --score-bg: #060a13;
+            --score-border: #334155;
+            --score-text: #ffffff;
+            --role-box-bg: rgba(15,23,42,.85);
+            --role-box-border: rgba(51,65,85,.8);
+            --round-bg: rgba(15,23,42,.9);
+          }
+          .stApp {
+            background: radial-gradient(circle at 50% 45%, #162044 0%, #0d1226 45%, #090a0e 100%) !important;
+            color: #e2e8f0 !important;
+          }
+          [data-testid="stSidebar"] {
+            background: linear-gradient(180deg, #0b1120 0%, #070b14 100%) !important;
+            border-right: 1px solid rgba(56,189,248,.16) !important;
+          }
+          [data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {
+            display: flex;
+            flex-direction: column;
+            min-height: calc(100vh - 2rem);
+          }
+          [data-testid="stHeader"] { background: transparent !important; }
+          .kpi-card {
+            background: linear-gradient(145deg, rgba(14,22,40,.92) 0%, rgba(10,16,29,.92) 100%);
+            border: 1px solid rgba(56,189,248,.18);
+            border-radius: 16px;
+            padding: 18px 20px;
+            box-shadow: 0 8px 24px rgba(0,0,0,.28);
+          }
+          .es-card {
+            background: rgba(13,20,36,.88);
+            border: 1px solid rgba(51,65,85,.75);
+            border-radius: 15px;
+            padding: 16px 18px;
+            margin-bottom: 10px;
+          }
+          .es-card:hover { border-color: rgba(34,211,238,.45); }
+          .bracket-card {
+            background: linear-gradient(160deg, rgba(16,25,46,.92) 0%, rgba(11,17,32,.92) 100%);
+            border: 1px solid rgba(99,102,241,.35);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,.3);
+          }
+          .bracket-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 7px 10px;
+            border-radius: 8px;
+            margin-top: 6px;
+            background: rgba(6,10,19,.65);
+            border: 1px solid rgba(30,41,59,.8);
+          }
+          .bracket-winner {
+            background: rgba(16,185,129,.12) !important;
+            border-color: rgba(52,211,153,.45) !important;
+          }
+          .form-w {
+            display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center;
+            border-radius: 6px; font-size: 11px; font-weight: 700; margin-right: 3px;
+            background: rgba(16,185,129,.16); color: #6ee7b7; border: 1px solid rgba(52,211,153,.4);
+          }
+          .form-l {
+            display: inline-block; width: 22px; height: 22px; line-height: 20px; text-align: center;
+            border-radius: 6px; font-size: 11px; font-weight: 700; margin-right: 3px;
+            background: rgba(244,63,94,.16); color: #fda4af; border: 1px solid rgba(251,113,133,.4);
+          }
+          div.stButton > button {
+            border-radius: 10px !important;
+            border: 1px solid #1e293b !important;
+            background-color: #11192c !important;
+            color: #e2e8f0 !important;
+          }
+          div.stButton > button:hover {
+            border-color: rgba(34,211,238,.6) !important;
+            color: #67e8f9 !important;
+          }
+          div.stButton > button[kind="primary"] {
+            background: linear-gradient(90deg, #06b6d4, #6366f1) !important;
+            color: #020617 !important;
+            border: none !important;
+            font-weight: 700 !important;
+          }
+        
+        </style>
